@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBNS Digital Directory - Business Profile Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1 class="logo-title">IBNS DIGITAL DIRECTORY</h1>
+                    <p class="logo-subtitle">Your Gateway to Business Excellence</p>
+                </div>
+                <div class="header-info">
+                    <p class="contact-info">📞 Contact: info@ibnsu.com | 🌐 www.ibnsu.com</p>
+                </div>
+            </div>
+        </div>
+    </header> -->
+
+    <main class="main-content">
+        
+            <div class="container-fluid">
+        
+            <div class="form-header">
+                <h1 class="form-title"> IBNS Digital Directory – Business Profile Questionnaire</h1>
+                <p class="form-description">Complete your business profile to be featured in our comprehensive digital directory</p>
+            </div>
+</div>
+<div class="container">
+            <form id="businessForm" class="business-form" novalidate>
+                <!-- Section A: Basic Information -->
+                <div class="form-section">
+                    <h3 class="section-title">A. Basic Information</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="businessName" class="form-label">1. Business / Organization Name: <span class="required">*</span></label>
+                            <input type="text" id="businessName" name="businessName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="ownerName" class="form-label">2. Owner / Contact Person Name: <span class="required">*</span></label>
+                            <input type="text" id="ownerName" name="ownerName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="designation" class="form-label">3. Designation: <span class="required">*</span></label>
+                            <input type="text" id="designation" name="designation" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mobileNumber" class="form-label">4. Mobile Number (WhatsApp): <span class="required">*</span></label>
+                            <input type="tel" id="mobileNumber" name="mobileNumber" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="alternateNumber" class="form-label">5. Alternate Contact Number:</label>
+                            <input type="tel" id="alternateNumber" name="alternateNumber" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="emailId" class="form-label">6. Email ID: <span class="required">*</span></label>
+                            <input type="email" id="emailId" name="emailId" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="website" class="form-label">7. Website (if any):</label>
+                            <input type="url" id="website" name="website" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section B: Location Details -->
+                <div class="form-section">
+                    <h3 class="section-title">B. Location Details</h3>
+                    <div class="form-grid">
+                        <div class="form-group form-group-full">
+                            <label for="fullAddress" class="form-label">8. Full Address: <span class="required">*</span></label>
+                            <textarea id="fullAddress" name="fullAddress" class="form-control" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="city" class="form-label">9. City / Town: <span class="required">*</span></label>
+                            <input type="text" id="city" name="city" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="district" class="form-label">10. District / State: <span class="required">*</span></label>
+                            <input type="text" id="district" name="district" class="form-control" required>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="googleMapLink" class="form-label">11. Google Map Location Link:</label>
+                            <input type="url" id="googleMapLink" name="googleMapLink" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section C: Business Details -->
+                <div class="form-section">
+                    <h3 class="section-title">C. Business Details</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="businessCategory" class="form-label">12. Business Category: <span class="required">*</span></label>
+                            <select id="businessCategory" name="businessCategory" class="form-control" required>
+                                <option value="">Select Category</option>
+                                <option value="shop">🛍 Shop / Retail</option>
+                                <option value="service">🏢 Service Center</option>
+                                <option value="tourism">🏨 Tourism / Hospitality</option>
+                                <option value="education">🎓 Education / Training</option>
+                                <option value="professional">💼 Professional Service (Doctor, Lawyer, Consultant, etc.)</option>
+                                <option value="logistics">🚚 Logistics / Transport</option>
+                                <option value="manufacturing">🏭 Manufacturing / Industry</option>
+                                <option value="agriculture">🌾 Agriculture / Food Production</option>
+                                <option value="export">📦 Export / Import</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="shortDescription" class="form-label">13. Short Description (One Line Tagline): <span class="required">*</span></label>
+                            <input type="text" id="shortDescription" name="shortDescription" class="form-control" required>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="fullDescription" class="form-label">14. Full Business Description (About Us): <span class="required">*</span></label>
+                            <textarea id="fullDescription" name="fullDescription" class="form-control" rows="4" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="yearEstablished" class="form-label">15. Year of Establishment: <span class="required">*</span></label>
+                            <input type="number" id="yearEstablished" name="yearEstablished" class="form-control" min="1800" max="2025" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="numberOfEmployees" class="form-label">16. Number of Employees:</label>
+                            <input type="number" id="numberOfEmployees" name="numberOfEmployees" class="form-control" min="1">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section D: Products / Services -->
+                <div class="form-section">
+                    <h3 class="section-title">D. Products / Services</h3>
+                    <div class="form-grid">
+                        <div class="form-group form-group-full">
+                            <label for="mainProducts" class="form-label">17. Main Products / Services Offered: <span class="required">*</span></label>
+                            <textarea id="mainProducts" name="mainProducts" class="form-control" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="specialFeatures" class="form-label">18. Special Features / USPs:</label>
+                            <textarea id="specialFeatures" name="specialFeatures" class="form-control" rows="3"></textarea>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="currentOffers" class="form-label">19. Current Offers / Discounts (if any):</label>
+                            <textarea id="currentOffers" name="currentOffers" class="form-control" rows="3"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section E: Media & Branding -->
+                <div class="form-section">
+                    <h3 class="section-title">E. Media & Branding</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="businessLogo" class="form-label">20. Business Logo (Upload / Send):</label>
+                            <input type="file" id="businessLogo" name="businessLogo" class="form-control" accept="image/*">
+                        </div>
+                        <div class="form-group">
+                            <label for="profilePhoto" class="form-label">21. Profile / Cover Photo:</label>
+                            <input type="file" id="profilePhoto" name="profilePhoto" class="form-control" accept="image/*">
+                        </div>
+                        <div class="form-group">
+                            <label for="productPhotos" class="form-label">22. Product / Service Photos (Max 5):</label>
+                            <input type="file" id="productPhotos" name="productPhotos" class="form-control" accept="image/*" multiple>
+                        </div>
+                        <div class="form-group">
+                            <label for="introVideo" class="form-label">23. Intro Video Link (if available):</label>
+                            <input type="url" id="introVideo" name="introVideo" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section F: Social Media Links -->
+                <div class="form-section">
+                    <h3 class="section-title">F. Social Media Links</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="facebookPage" class="form-label">24. Facebook Page:</label>
+                            <input type="url" id="facebookPage" name="facebookPage" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="instagram" class="form-label">25. Instagram:</label>
+                            <input type="url" id="instagram" name="instagram" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="linkedin" class="form-label">26. LinkedIn:</label>
+                            <input type="url" id="linkedin" name="linkedin" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="youtubeChannel" class="form-label">27. YouTube Channel:</label>
+                            <input type="url" id="youtubeChannel" name="youtubeChannel" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="otherPlatforms" class="form-label">28. Other Platforms:</label>
+                            <input type="text" id="otherPlatforms" name="otherPlatforms" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section G: Customer Engagement -->
+                <div class="form-section">
+                    <h3 class="section-title">G. Customer Engagement</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="preferredContact" class="form-label">29. Preferred Contact Method: <span class="required">*</span></label>
+                            <select id="preferredContact" name="preferredContact" class="form-control" required>
+                                <option value="">Select Method</option>
+                                <option value="call">Call</option>
+                                <option value="whatsapp">WhatsApp</option>
+                                <option value="email">Email</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="workingHours" class="form-label">30. Business Working Hours: <span class="required">*</span></label>
+                            <input type="text" id="workingHours" name="workingHours" class="form-control" placeholder="e.g., 9:00 AM - 6:00 PM" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="weeklyOff" class="form-label">31. Weekly Off Day:</label>
+                            <select id="weeklyOff" name="weeklyOff" class="form-control">
+                                <option value="">Select Day</option>
+                                <option value="monday">Monday</option>
+                                <option value="tuesday">Tuesday</option>
+                                <option value="wednesday">Wednesday</option>
+                                <option value="thursday">Thursday</option>
+                                <option value="friday">Friday</option>
+                                <option value="saturday">Saturday</option>
+                                <option value="sunday">Sunday</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="languagesSpoken" class="form-label">32. Languages Spoken:</label>
+                            <input type="text" id="languagesSpoken" name="languagesSpoken" class="form-control" placeholder="e.g., English, Hindi, Malayalam">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section H: Membership & Networking -->
+                <div class="form-section">
+                    <h3 class="section-title">H. Membership & Networking</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="memberCode" class="form-label">33. IBNS Member Code (if applicable):</label>
+                            <input type="text" id="memberCode" name="memberCode" class="form-control">
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label class="form-label">34. Interested in Business Networking Opportunities? <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="networkingInterested" value="yes" required>
+                                    <span class="radio-text">Yes</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="networkingInterested" value="no" required>
+                                    <span class="radio-text">No</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="specialDeals" class="form-label">35. Willing to Offer Special Deals to IBNS Members? (Yes/No – Details):</label>
+                            <textarea id="specialDeals" name="specialDeals" class="form-control" rows="3" placeholder="Please specify if yes and provide details"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn--primary btn--lg">Submit Business Profile</button>
+                    <!-- <button type="reset" class="btn btn--outline btn--lg">Reset Form</button> -->
+                </div>
+            </form>
+        </div>
+    </main>
+
+   
+
+   
+
+    <script src="app.js"></script>
+</body>
+</html>
